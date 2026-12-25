@@ -1,7 +1,7 @@
 # Beyond segmentation accuracy
 ### Pathology-aware artificial intelligence for quantitative Alzheimer’s disease neuropathology
 
-**Yuzhuo Zhang† · Sukhera Ahmad Yar† · Zefeng Yuan · Xingyi Ma* · Farah Deeba Memon***
+**Yuzhuo Zhang† · Sukhera Ahmad Yar† · Zefeng Yuan · Xingyi Ma<sup>*</sup> · Farah Deeba Memon<sup>*</sup>**
 
 Aberdeen Institute of Data Science and Artificial Intelligence, South China Normal University, Guangzhou, China  
 School of Biomedical Engineering, Harbin Institute of Technology, Shenzhen, China
